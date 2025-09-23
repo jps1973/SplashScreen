@@ -11,7 +11,7 @@ int WINAPI WinMain( HINSTANCE hInstance, HINSTANCE, LPTSTR, int )
 	ZeroMemory( &msg, sizeof( msg ) );
 
 	// Show splash screen
-	SplashScreenWindowShow( hInstance );
+	SplashScreenWindowShow( hInstance, ABOUT_MESSAGE_TEXT );
 
 	return msg.wParam;
 
